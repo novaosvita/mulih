@@ -305,6 +305,12 @@ function menuInit() {
 			document.documentElement.toggleAttribute("data-fls-menu-open");
 		}
 	});
+	document.addEventListener("click", function(e) {
+		if (e.target.closest(".menu__link") && document.documentElement.hasAttribute("data-fls-menu-open")) {
+			bodyLockToggle();
+			document.documentElement.removeAttribute("data-fls-menu-open");
+		}
+	});
 }
 document.querySelector("[data-fls-menu]") && window.addEventListener("load", menuInit);
 //#endregion
