@@ -402,8 +402,7 @@ body {
 .menu__link {
   font-family: var(--font-family);
   color: var(--color-area);
-}
-.menu__link {
+  font-size: 1.125rem;
   font-weight: 500;
   line-height: 1.44;
   letter-spacing: 0.03rem;
@@ -972,7 +971,7 @@ textarea.input {
     transform: translateX(0);
   }
   .menu__link {
-    font-size: 1.5rem;
+    font-size: 1.375rem;
   }
   .icon-menu {
     display: block;
@@ -981,7 +980,7 @@ textarea.input {
     width: 1.4375rem;
     height: 1.125rem;
     z-index: 5;
-    right: -0.9375rem;
+    right: -0.75rem;
   }
   .icon-menu span, .icon-menu::before, .icon-menu::after {
     content: "";
@@ -1081,6 +1080,9 @@ textarea.input {
   .titleblock__label {
     margin-bottom: 0.9375rem;
   }
+  .menu__link {
+    font-size: 1.5rem;
+  }
   .header {
     top: 0.9375rem;
   }
@@ -1145,9 +1147,6 @@ textarea.input {
   }
   .titleblock__title--big {
     font-size: 1.875rem;
-  }
-  .menu__link {
-    font-size: 1rem;
   }
   .header__logo {
     height: 1.875rem;
@@ -1271,9 +1270,6 @@ textarea.input {
   }
   .titleblock__title--big {
     font-size: clamp( 1.875rem , 1.12361878453125rem  +  3.7569060773vw , 4rem );
-  }
-  .menu__link {
-    font-size: clamp( 1rem , 0.955801104975rem  +  0.2209944751vw , 1.125rem );
   }
   .header__blockbutton {
     gap: clamp( 0.1875rem , 0.09910220994375rem  +  0.4419889503vw , 0.4375rem );
@@ -1418,9 +1414,6 @@ textarea.input {
   }
   .titleblock__title--big {
     font-size: 4rem;
-  }
-  .menu__link {
-    font-size: 1.125rem;
   }
   .header__blockbutton {
     gap: 0.4375rem;
