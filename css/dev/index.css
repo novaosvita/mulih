@@ -196,6 +196,14 @@ body {
 .discover {
   scroll-margin-top: 5rem;
 }
+.discover {
+  translate: 0 20%;
+  transition-property: translate;
+  transition-duration: 1s;
+}
+.discover.--watcher-view {
+  translate: 0 0;
+}
 .discover__container {
   margin-top: 6.25rem;
   margin-bottom: 7.625rem;
@@ -212,6 +220,12 @@ body {
 
 .advantes-block {
   scroll-margin-top: 1.25rem;
+  translate: 0 20%;
+  transition-property: translate;
+  transition-duration: 1s;
+}
+.advantes-block.--watcher-view {
+  translate: 0 0;
 }
 .advantes-block__container {
   background-color: var(--bg-label);
@@ -228,6 +242,12 @@ body {
 
 .about-us {
   scroll-margin-top: 7.5rem;
+  translate: 0 20%;
+  transition-property: translate;
+  transition-duration: 1s;
+}
+.about-us.--watcher-view {
+  translate: 0 0;
 }
 .about-us__content {
   display: flex;
@@ -257,6 +277,12 @@ body {
 
 .about-say {
   scroll-margin-top: 6.25rem;
+  translate: 0 20%;
+  transition-property: translate;
+  transition-duration: 1s;
+}
+.about-say.--watcher-view {
+  translate: 0 0;
 }
 .cards-say {
   display: flex;
