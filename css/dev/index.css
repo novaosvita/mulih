@@ -197,15 +197,12 @@ body {
   scroll-margin-top: 5rem;
 }
 .discover {
-  translate: 0 2.5rem;
-  opacity: 0;
-  transition-property: translate, opacity;
-  transition-duration: 0.6s;
-  transition-timing-function: ease-out;
+  translate: 0 20%;
+  transition-property: translate;
+  transition-duration: 1s;
 }
 .discover.--watcher-view {
   translate: 0 0;
-  opacity: 1;
 }
 .discover__container {
   margin-top: 6.25rem;
@@ -248,6 +245,15 @@ body {
 
 .about-us {
   scroll-margin-top: 7.5rem;
+  translate: 0 2.5rem;
+  opacity: 0;
+  transition-property: translate, opacity;
+  transition-duration: 0.6s;
+  transition-timing-function: ease-out;
+}
+.about-us.--watcher-view {
+  translate: 0 0;
+  opacity: 1;
 }
 .about-us__content {
   display: flex;
@@ -277,6 +283,15 @@ body {
 
 .about-say {
   scroll-margin-top: 6.25rem;
+  translate: 0 2.5rem;
+  opacity: 0;
+  transition-property: translate, opacity;
+  transition-duration: 0.6s;
+  transition-timing-function: ease-out;
+}
+.about-say.--watcher-view {
+  translate: 0 0;
+  opacity: 1;
 }
 .cards-say {
   display: flex;
@@ -1076,6 +1091,9 @@ textarea.input {
   .cards {
     padding-bottom: 1.875rem;
   }
+  .about-us {
+    translate: 0 1.25rem;
+  }
   .about-us__content {
     display: flex;
     flex-direction: column-reverse;
@@ -1091,6 +1109,9 @@ textarea.input {
   }
   .about-us__text-block .button--learn-big {
     align-self: flex-end;
+  }
+  .about-say {
+    translate: 0 1.25rem;
   }
   .titleblock {
     gap: 0.625rem;
