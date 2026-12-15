@@ -1180,6 +1180,9 @@ textarea.input {
   .header {
     top: 0.9375rem;
   }
+  .propertycard.--watcher-view .propertycard__image {
+    scale: 1.08;
+  }
   .propertycard__title {
     min-height: 1.95rem;
   }
