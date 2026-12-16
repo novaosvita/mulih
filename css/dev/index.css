@@ -181,8 +181,25 @@ body {
   flex: 0 0 50%;
   margin-top: -3.125rem;
 }
+.hero__content .titleblock__title,
+.hero__content .titleblock__text {
+  translate: 0 1.875rem;
+  opacity: 0;
+  transition-property: translate, opacity;
+  transition-duration: 0.8s;
+  transition-timing-function: ease-out;
+}
+.hero__content .titleblock__title.--watcher-view,
+.hero__content .titleblock__text.--watcher-view {
+  translate: 0 0;
+  opacity: 1;
+}
+.hero__content .titleblock__text {
+  transition-delay: 0.2s;
+}
 .hero__block-img {
   flex: 0 0 55%;
+  margin-top: 2.8125rem;
 }
 .hero__block-img {
   translate: 0 2.5rem;
@@ -190,7 +207,7 @@ body {
   transition-property: translate, opacity;
   transition-duration: 0.8s;
   transition-timing-function: ease-out;
-  transition-delay: 0.3s;
+  transition-delay: 0.5s;
 }
 .hero__block-img.--watcher-view {
   translate: 0 0;
