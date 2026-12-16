@@ -201,6 +201,8 @@ body {
   margin-right: -5%;
   min-width: 0;
   align-self: flex-end;
+}
+.hero__block-img {
   translate: 0 2.5rem;
   opacity: 0;
   transition-property: translate, opacity;
@@ -392,6 +394,8 @@ html:not([data-fls-touch]) .discover-card__content:has(.propertycard:hover) .pro
 .titleblock__title--big {
   max-width: 36.25rem;
   font-size: 4rem;
+}
+.titleblock__title--big {
   white-space: normal;
   overflow-wrap: break-word;
   margin-bottom: 0.5rem;
@@ -749,7 +753,6 @@ textarea.input {
 }
 .button--signin, .button--login {
   padding: 0.875rem 2rem;
-  font-size: 1rem;
 }
 .button--login {
   color: var(--color-button);
@@ -1034,7 +1037,10 @@ textarea.input {
 }@media (max-width: 62em){
   .hero__container {
     min-height: auto;
-    padding-top: 11.5625rem;
+    padding-top: 10.3125rem;
+  }
+  .hero__block-img {
+    margin-top: -3.4375rem;
   }
   .cards-say {
     flex-direction: column;
@@ -1154,12 +1160,21 @@ textarea.input {
 }@media (max-width: 48em){
   .hero__container {
     flex-direction: column;
-    gap: -3.75rem;
+    gap: 0.3125rem;
     justify-content: center;
-    padding-top: 7.5rem;
+    padding-top: 8.75rem;
   }
   .hero__content {
     flex: none;
+  }
+  .hero__content .titleblock__label {
+    display: none;
+  }
+  .hero__content .titleblock__text {
+    max-width: 60%;
+  }
+  .hero__block-img {
+    margin-top: -0.3125rem;
   }
   .hero__block-img {
     flex: none;
@@ -1227,17 +1242,16 @@ textarea.input {
     align-items: flex-start;
   }
   .titleblock__label {
-    margin-bottom: 0.75rem;
-    padding: 0.5rem 1.125rem;
-    font-size: 1rem;
+    margin-bottom: 0.3125rem;
+    padding: 0.4375rem 0.75rem;
+    font-size: 0.875rem;
   }
-  .titleblock__title--big {
-    font-size: 2rem;
+  .titleblock__label--big {
+    margin-bottom: 0.3125rem;
   }
   .titleblock__text {
     line-height: 1.5;
-    letter-spacing: 0.03125rem;
-    max-width: 60%;
+    letter-spacing: 0.0375rem;
   }
   .menu__link {
     font-size: 1.5rem;
@@ -1275,8 +1289,9 @@ textarea.input {
     text-align: center;
   }
 }@media (max-width: 30em){
-  .titleblock__text {
-    max-width: 95%;
+  .hero__content .titleblock__text {
+    max-width: 90%;
+    display: none;
   }
 }@media (width < 20em){
   .discover-card__content {
@@ -1311,6 +1326,9 @@ textarea.input {
   }
   .titleblock__title {
     font-size: 2.25rem;
+  }
+  .titleblock__title--big {
+    font-size: 1.875rem;
   }
   .header__logo {
     height: 1.875rem;
@@ -1432,6 +1450,9 @@ textarea.input {
   .titleblock__title {
     font-size: clamp( 2.25rem , 1.98480662983125rem  +  1.3259668508vw , 3rem );
   }
+  .titleblock__title--big {
+    font-size: clamp( 1.875rem , 1.12361878453125rem  +  3.7569060773vw , 4rem );
+  }
   .header__blockbutton {
     gap: clamp( 0.1875rem , 0.09910220994375rem  +  0.4419889503vw , 0.4375rem );
   }
@@ -1513,7 +1534,7 @@ textarea.input {
   }
 }@media (width >= 40.625em) and (width < 76.5625em){
   .hero__content .titleblock__title--big {
-    font-size: clamp( 1.875rem , 0.3206521739125rem  +  3.8260869565vw , 3.25rem );
+    font-size: clamp( 1.875rem , -0.52717391304375rem  +  5.9130434783vw , 4rem );
   }
 }@media (width >= 62em) and (width < 90em){
   .menu__list {
@@ -1545,7 +1566,7 @@ textarea.input {
   }
 }@media (width >= 76.5625em){
   .hero__content .titleblock__title--big {
-    font-size: 3.25rem;
+    font-size: 4rem;
   }
   .discover-card__content {
     gap: 2.125rem;
@@ -1579,6 +1600,9 @@ textarea.input {
   }
   .titleblock__title {
     font-size: 3rem;
+  }
+  .titleblock__title--big {
+    font-size: 4rem;
   }
   .header__blockbutton {
     gap: 0.4375rem;
